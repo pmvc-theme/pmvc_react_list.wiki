@@ -1,8 +1,6 @@
 # fixed-data-table
    * http://facebook.github.io/fixed-data-table/
 
-# fixed-data-table alternative
-https://github.com/bvaughn/react-virtualized/
 
 # Take a note
 
