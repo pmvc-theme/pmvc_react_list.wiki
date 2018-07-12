@@ -1,3 +1,6 @@
+# Git Hub
+# fixed-data-table 2
+   * https://github.com/schrodinger/fixed-data-table-2
 # fixed-data-table
    * http://facebook.github.io/fixed-data-table/
 
